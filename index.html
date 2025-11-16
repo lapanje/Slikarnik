@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Slikarnik</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <script src="script.js" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    </head>
+    <body>
+        <header>
+            <p>Slikarnik</p>
+        </header>
+        <main>
+            <div>
+                <div class="div" id="upload">
+                    <p class="heading">Naloži sliko</p>
+                    <input type="file" id="uploadInput" accept="image/*">
+                </div>
+                <div class="div" id="predogled">
+                    <p class="heading">Predogled slike</p>
+                    <canvas id="imageCanvas"></canvas>
+                </div>
+            </div>
+            <div>
+                <div class="div" id="operacije">
+                    <p class="heading">Operacije</p>
+                    <p>Filtri</p>
+                    <button type="button" id="grayscaleBtn">Grayscale</button>
+                    <button type="button" id="boxBlurBtn">Box blur</button>
+                    <button type="button" id="gaussianBlurBtn">Gaussian blur</button>
+                    <button type="button" id="sobelBtn">Sobel</button>
+                    <button type="button" id="laplacianBtn">Laplacian</button><br><br>
+                    <label for="thresholdSlider">Threshold: </label>
+                    <input type="range" min="0" max="255" id="thresholdSlider">
+                    <button type="button" id="thresholdBtn">Izvedi</button><br><br>
+                    <p>Odstrani kanale</p>
+                    <button type="button" id="redRemoveBtn">Red</button>
+                    <button type="button" id="greenRemoveBtn">Green</button>
+                    <button type="button" id="blueRemoveBtn">Blue</button><br><br>
+                    <p>Poudari kanale</p>
+                    <input type="range" id="redSlider">
+                    <button type="button" id="redAddBtn">Red</button><br>
+                    <input type="range" id="greenSlider">
+                    <button type="button" id="greenAddBtn">Green</button><br>
+                    <input type="range" id="blueSlider">
+                    <button type="button" id="blueAddBtn">Blue</button><br><br>
+                    <button type="button" id="ostrenjeBtn">Ostrenje</button>
+                    <button type="button" id="neOstrenjeBtn">Neostrenje</button><br><br>
+                </div>
+            </div>
+            <div class="div" id="graf">
+                <p class="heading">Graf</p>
+                <canvas id="graphCanvas"></canvas>
+            </div>
+        </main>
+    </body>
+</html>
